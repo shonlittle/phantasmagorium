@@ -1,0 +1,8 @@
+{"budget": 150, "shots":[
+  {"id":"platform", "prompt":"Locked wide shot of a single red suitcase at an empty station.", "cents":50,
+   "fixtures":[
+      {"file":"a.mp4","score":52,"correction":"Keep the handle fixed and the camera stationary."},
+      {"file":"b.mp4","score":91,"correction":""}]},
+  {"id":"departure","prompt":"The suitcase rolls left out of frame.", "cents":50,
+   "fixtures":[{"file":"c.mp4","score":65,"correction":"Keep the wheels touching the ground."}]}
+]}
